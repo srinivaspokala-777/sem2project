@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+   height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(270deg, #ff7e5f, #feb47b, #86a8e7, #91eae4 , #f6d365, #fda085, #f6d365, #fda085, #f6d365, #fda085, #f6d365, #fda085);
+  background-size: 600% 600%;
+  animation: gradientMove 10s ease infinite;
+}
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
